@@ -1,0 +1,34 @@
+.c1{
+    color: blue;
+    font-size: 10px;
+}
+#id1{
+    color: blueviolet;
+}
+#id3{
+    color: aqua;
+}
+.box{
+    display: flex;
+    background-color: black;
+    flex-direction: row;
+    justify-content: space-between;
+    border-color: brown;
+    height: 20px;
+    width: full;
+    border: 5px solid orange;
+    padding: 20px;
+}
+p{
+    color: aliceblue;
+}
+.p{
+    color: chocolate;
+}
+.red{
+    color: blue;
+}
+.darkmode{
+color: aliceblue;
+background-color: black;
+}
